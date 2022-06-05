@@ -1,8 +1,6 @@
 # Visual Studio Code Setup
 
-This section covers the project setup and helps you to getting started.   
-Moreover, you won't even need to do anything since the project comes with all the setup and configs.  
-In case you want to adapt some of these gadgets in your project, then this wiki will help you out. 
+In case you want to adapt some of these gadgets in your project, then this section will help you out. 
 
 ## .vscode/settings
 
