@@ -41,7 +41,7 @@ The vscode extensions eslint, shell-format and dotenv are required.
 
 This extension sorts the imports ⇒ No more merge conflicts over jumpy imports ;)
 
-Create the `import-sorter.json` and [adapt](https://marketplace.visualstudio.com/items?itemName=mike-co.import-sorter) the rules if needed:
+Create the `import-sorter.json` and [adapt](https://marketplace.visualstudio.com/items?itemName=mike-co.import-sorter) if needed:
 
 ```json
 {
